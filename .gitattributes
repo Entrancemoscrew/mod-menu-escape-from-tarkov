@@ -1,0 +1,9 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# se6e-d414
+# adr8c3

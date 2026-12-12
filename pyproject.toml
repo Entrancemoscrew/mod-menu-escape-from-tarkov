@@ -1,0 +1,18 @@
+[project]
+name = "mod-menu-escape-from-tarkov"
+version = "0.3.0"
+description = "Sample preset printer for Escape From Tarkov"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+mod-menu-escape-from-tarkov = "mod_menu_escape_from_tarkov.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 958a-7df1
+# nkadpq
